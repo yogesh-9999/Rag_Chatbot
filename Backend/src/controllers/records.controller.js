@@ -1,5 +1,3 @@
-// import { getCollection } from "../config/db.js";
-
 import { getCollection } from "../config/db.js";
 import { flattenInsuranceRecord } from "../utils/formatter.js";
 import { getEmbeddings } from "../services/embedding.service.js";

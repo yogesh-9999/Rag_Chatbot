@@ -42,7 +42,7 @@ export const dbSchemas = {
       },
     },
   },
-  
+
   text_document_embeddings: {
     bsonType: "object",
     required: [
@@ -76,35 +76,5 @@ export const dbSchemas = {
       },
     },
   },
-  query_history: {
-    bsonType: "object",
-    required: ["query", "answer", "timestamp"], // Only require the bare essentials
-    properties: {
-      query: {
-        bsonType: "string",
-        description: "The raw text string of the user query",
-      },
-      answer: {
-        bsonType: "string",
-        description: "The text response received from the LLM",
-      },
-      timestamp: {
-        bsonType: "date",
-        description: "ISO date object tracking when this query hit the server",
-      },
-      sources: {
-        bsonType: "array",
-        description:
-          "Optional array containing metadata about matches used for context",
-        items: {
-          bsonType: "object",
-          properties: {
-            policyNumber: { bsonType: "string" },
-            customerName: { bsonType: "string" },
-            score: { bsonType: "double" },
-          },
-        },
-      },
-    },
-  },
+  
 };
